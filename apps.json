@@ -1,0 +1,41 @@
+{
+  "name": "Dashboard",
+  "identifier": "com.fsemyon.dashboard-builds",
+  "subtitle": "Dashboard builds",
+  "website": "https://github.com/fsemyon/dashboard-builds",
+  "apps": [
+    {
+      "name": "Dashboard",
+      "bundleIdentifier": "com.fsemyon.garminplayer",
+      "developerName": "fsemyon",
+      "subtitle": "Books and music, Garmin remote",
+      "localizedDescription": "Books and music from Yandex Music with a Garmin watch remote.",
+      "iconURL": "https://raw.githubusercontent.com/fsemyon/dashboard-builds/main/icon.png",
+      "tintColor": "8E9AAF",
+      "version": "0.15",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://github.com/fsemyon/dashboard-builds/releases/download/v0.15/Dashboard-0.15.ipa",
+      "size": 1683141,
+      "versions": [
+        {
+          "version": "0.15",
+          "buildVersion": "15",
+          "date": "2026-12-17",
+          "localizedDescription": "Dashboard 0.15",
+          "downloadURL": "https://github.com/fsemyon/dashboard-builds/releases/download/v0.15/Dashboard-0.15.ipa",
+          "size": 1683141,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSAlarmKitUsageDescription": "Таймеры и будильники, которые вы ставите через Siri и Player",
+          "NSBluetoothAlwaysUsageDescription": "Связь с часами Garmin: пульт книг и музыки",
+          "NSBluetoothPeripheralUsageDescription": "Связь с часами Garmin: пульт книг и музыки"
+        }
+      }
+    }
+  ],
+  "news": []
+}
