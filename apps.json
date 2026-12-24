@@ -12,11 +12,20 @@
       "localizedDescription": "Books and music from Yandex Music with a Garmin watch remote.",
       "iconURL": "https://raw.githubusercontent.com/fsemyon/dashboard-builds/main/icon.png",
       "tintColor": "8E9AAF",
-      "version": "0.18",
-      "versionDate": "2026-12-18",
-      "downloadURL": "https://github.com/fsemyon/dashboard-builds/releases/download/v0.18/Dashboard-0.18.ipa",
-      "size": 1696734,
+      "version": "0.19",
+      "versionDate": "2026-12-24",
+      "downloadURL": "https://github.com/fsemyon/dashboard-builds/releases/download/v0.19/Dashboard-0.19.ipa",
+      "size": 1823827,
       "versions": [
+        {
+          "version": "0.19",
+          "buildVersion": "18",
+          "date": "2026-12-24",
+          "localizedDescription": "Dashboard 0.19",
+          "downloadURL": "https://github.com/fsemyon/dashboard-builds/releases/download/v0.19/Dashboard-0.19.ipa",
+          "size": 1823827,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.18",
           "buildVersion": "17",
@@ -59,7 +68,9 @@
         "privacy": {
           "NSAlarmKitUsageDescription": "Таймеры и будильники, которые вы ставите через Siri и Player",
           "NSBluetoothAlwaysUsageDescription": "Связь с часами Garmin: пульт книг и музыки",
-          "NSBluetoothPeripheralUsageDescription": "Связь с часами Garmin: пульт книг и музыки"
+          "NSBluetoothPeripheralUsageDescription": "Связь с часами Garmin: пульт книг и музыки",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "Держит Dashboard в памяти, чтобы часы получали ответ. Координаты не сохраняются",
+          "NSLocationWhenInUseUsageDescription": "Держит Dashboard в памяти, чтобы часы получали ответ. Координаты не сохраняются"
         }
       }
     }
