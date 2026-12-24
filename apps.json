@@ -12,11 +12,20 @@
       "localizedDescription": "Books and music from Yandex Music with a Garmin watch remote.",
       "iconURL": "https://raw.githubusercontent.com/fsemyon/dashboard-builds/main/icon.png",
       "tintColor": "8E9AAF",
-      "version": "0.26",
+      "version": "0.27",
       "versionDate": "2026-12-24",
-      "downloadURL": "https://github.com/fsemyon/dashboard-builds/releases/download/v0.26/Dashboard-0.26.ipa",
-      "size": 1905191,
+      "downloadURL": "https://github.com/fsemyon/dashboard-builds/releases/download/v0.27/Dashboard-0.27.ipa",
+      "size": 1908240,
       "versions": [
+        {
+          "version": "0.27",
+          "buildVersion": "26",
+          "date": "2026-12-24",
+          "localizedDescription": "Dashboard 0.27",
+          "downloadURL": "https://github.com/fsemyon/dashboard-builds/releases/download/v0.27/Dashboard-0.27.ipa",
+          "size": 1908240,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.26",
           "buildVersion": "25",
@@ -51,15 +60,6 @@
           "localizedDescription": "Dashboard 0.23",
           "downloadURL": "https://github.com/fsemyon/dashboard-builds/releases/download/v0.23/Dashboard-0.23.ipa",
           "size": 1876957,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.22",
-          "buildVersion": "21",
-          "date": "2026-12-24",
-          "localizedDescription": "Dashboard 0.22",
-          "downloadURL": "https://github.com/fsemyon/dashboard-builds/releases/download/v0.22/Dashboard-0.22.ipa",
-          "size": 1875227,
           "minOSVersion": "17.0"
         }
       ],
